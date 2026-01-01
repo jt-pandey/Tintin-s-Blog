@@ -1,0 +1,195 @@
+/* =========================================================
+   NEO-BRUTALIST DARK THEME — FINAL
+   ========================================================= */
+
+/* ----------------------------
+   Variables
+----------------------------- */
+:root {
+    --bg: #151515;
+    --ink: #e4e4e4;
+    --muted: #b3b3b3;
+
+    --panel: #1c1c1c;
+    --panel-alt: #222222;
+
+    --accent: #ff4d8d;
+
+    --border: #2d2d2d;
+    --radius: 8px;
+}
+
+/* ----------------------------
+   Reset
+----------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    padding: 32px;
+    background: radial-gradient(circle at top, #1b1b1b, #111);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+}
+
+/* ----------------------------
+   Containers
+----------------------------- */
+header,
+div.page,
+footer {
+    max-width: 760px;
+    margin: 0 auto 32px auto;
+    padding: 28px 32px;
+    background: linear-gradient(180deg, var(--panel), var(--panel-alt));
+    border: 1px solid var(--border);
+    border-left: 6px solid var(--accent);
+    border-radius: var(--radius);
+}
+
+/* ----------------------------
+   Header
+----------------------------- */
+header h1 {
+    margin: 0 0 12px 0;
+    font-size: 2.8rem;
+    font-weight: 900;
+    letter-spacing: -0.03em;
+}
+
+header h1::after {
+    content: "";
+    display: block;
+    width: 72px;
+    height: 6px;
+    margin-top: 12px;
+    background: var(--accent);
+}
+
+header nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0 0 0;
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* ----------------------------
+   Links / Nav buttons
+----------------------------- */
+a {
+    color: var(--ink);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+header nav a {
+    border: 2px solid var(--border);
+    padding: 6px 14px;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+header nav a:hover {
+    background: var(--accent);
+    color: #111;
+}
+
+/* ----------------------------
+   Page content
+----------------------------- */
+div.page h1 {
+    font-size: 2.1rem;
+    margin-top: 0;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
+
+div.page h2 {
+    font-size: 1.4rem;
+    margin-top: 2.2rem;
+    padding-bottom: 8px;
+    border-bottom: 3px solid var(--border);
+    font-weight: 800;
+}
+
+div.page p {
+    max-width: 65ch;
+    margin: 1em 0;
+}
+
+/* ----------------------------
+   Metadata / small text
+----------------------------- */
+small,
+.meta {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ----------------------------
+   Code
+----------------------------- */
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background: #181818;
+    padding: 3px 6px;
+    border-radius: 4px;
+    color: #9fefff;
+}
+
+pre {
+    background: #181818;
+    padding: 16px;
+    border-left: 6px solid var(--accent);
+    overflow-x: auto;
+}
+
+/* ----------------------------
+   Footer
+----------------------------- */
+footer {
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+    border-left: none;
+}
+
+/* =========================================================
+   MOBILE — EDGE-TO-EDGE BRUTALISM
+   ========================================================= */
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px 8px;
+    }
+
+    header,
+    div.page,
+    footer {
+        padding: 16px 14px;
+        margin-bottom: 24px;
+
+        /* Flatten the cards */
+        border-radius: 0;
+        border-left: none;
+        border-right: none;
+    }
+
+    header h1 {
+        font-size: 2.2rem;
+    }
+
+    header h1::after {
+        width: 56px;
+    }
+}
